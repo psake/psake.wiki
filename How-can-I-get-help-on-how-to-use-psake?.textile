@@ -13,8 +13,6 @@ Get-Help Invoke-psake -full
 To list functions available in the psake module:
 
 <pre>
-Get-Command -module psake
-
 C:\Software\psake> Get-Command -module psake
 
 CommandType     Name                                                          Definition
@@ -34,7 +32,6 @@ Function        TaskTearDown                                                  ..
 To Get example usage for individual functions in the psake powershell module, use Get-Help, For example:
 
 <pre>
-Get-Help Assert -examples
 
 C:\Software\psake> Get-Help Assert -examples
 
