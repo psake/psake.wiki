@@ -27,6 +27,6 @@ h2. Messages
 There is a TeamCity module included in the "Psake Contrib project":https://github.com/JamesKovacs/psake-contrib/ which provides tighter integration with TeamCity.  For example, you can report the currently-executing task to TeamCity by inserting the following lines into your build script (after the Properties section):
 <pre><code>Include .\teamcity.psm1
 TaskSetup {
-    TeamCity-ReportBuildProgress "Running task $($script:context.Peek().currentTaskName)"
+    TeamCity-ReportBuildProgress "Running task $($psake.context.Peek().currentTaskName)"
 }
 </code></pre>
