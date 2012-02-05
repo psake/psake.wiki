@@ -1,8 +1,14 @@
-h2. PowerShell runner
+h2. The new way
+
+Since commit d185d23d02 Invoke-psake no longer returns a proper exit code for failed build so TeamCity would not be able to detect that. You should now execute psake.cmd instead (details TBD).
+
+h2. The old way (will not work without modifications since d185d23d02)
+
+h3. PowerShell runner
 
 TeamCity 6.5 has a bundled PowerShell runner, which can be used to run psake builds.  For older versions of TeamCity, the "PowerShell runner plug-in":http://confluence.jetbrains.net/display/TW/PowerShell will do the job; you can download the plug-in's binaries "here":http://teamcity.jetbrains.net/repository/download/bt268/50151:id/teamcity-powershell.zip. See "Installing Additional Plugins":http://confluence.jetbrains.net/display/TCD6/Installing+Additional+Plugins for general help on installing plug-ins for TeamCity.
 
-h2. Setup
+h3. Setup
 
 Add a new build step and select *PowerShell* runner.
 
@@ -15,7 +21,7 @@ Add a new build step and select *PowerShell* runner.
 
 Now you are ready.
 
-h2. Parameters
+h3. Parameters
 
 If you need parameterize your build script, you can use the predefined "TeamCity parameters and variables":http://confluence.jetbrains.net/display/TCD6/Defining+and+Using+Build+Parameters+in+Build+Configuration. Pass in the parameters as a hash table using the following syntax:
 <pre><code>& .\psake.ps1 -parameters @{build_number=%build.number%}</code></pre>
@@ -23,7 +29,7 @@ If you need parameterize your build script, you can use the predefined "TeamCity
 You can pass multiple parameters by separating them with commas:
 <pre><code>& .\psake.ps1 -parameters @{build_number=%build.number%,personal_build=%build.is.personal%}</code></pre>
 
-h2. Messages
+h3. Messages
 
 There is a TeamCity module included in the "Psake Contrib project":https://github.com/JamesKovacs/psake-contrib/ which provides tighter integration with TeamCity.  For example, you can report the currently-executing task to TeamCity by inserting the following lines into your build script (after the Properties section):
 <pre><code>Include .\teamcity.psm1
