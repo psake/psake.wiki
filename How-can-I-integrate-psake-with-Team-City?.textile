@@ -11,6 +11,7 @@ Add a new build step and select *PowerShell* runner.
 # Select *Source code* mode in Script input
 # Insert <code>& .\psake.ps1</code> to run default build
 # Set additional command line parameters <code>-NoProfile -ExecutionPolicy Unrestricted</code>
+# Make sure you have added **<code>$psake.use_exit_on_error = $true</code>** somewhere before the Invoke-psake call (e.g., amend the <code>psake.ps1</code> file)
 
 Now you are ready.
 
