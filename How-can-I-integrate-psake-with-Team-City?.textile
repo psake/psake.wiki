@@ -25,7 +25,7 @@ If you need parameterize your build script, you can use the predefined "TeamCity
 <pre><code>& .\psake.ps1 -parameters @{build_number=%build.number%}</code></pre>
 
 You can pass multiple parameters by separating them with commas:
-<pre><code>& .\psake.ps1 -parameters @{build_number=%build.number%,personal_build=%build.is.personal%}</code></pre>
+<pre><code>& .\psake.ps1 -parameters @{build_number=%build.number%; personal_build=%build.is.personal%}</code></pre>
 
 h3. Messages
 
