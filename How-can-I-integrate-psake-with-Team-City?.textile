@@ -24,7 +24,7 @@ h3. Parameters
 If you need parameterize your build script, you can use the predefined "TeamCity parameters and variables":http://confluence.jetbrains.net/display/TCD6/Defining+and+Using+Build+Parameters+in+Build+Configuration. Pass in the parameters as a hash table using the following syntax:
 <pre><code>& .\psake.ps1 -parameters @{build_number=%build.number%}</code></pre>
 
-You can pass multiple parameters by separating them with commas:
+You can pass multiple parameters by separating them with semicolons:
 <pre><code>& .\psake.ps1 -parameters @{build_number=%build.number%; personal_build=%build.is.personal%}</code></pre>
 
 h3. Messages
