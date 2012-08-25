@@ -26,7 +26,7 @@ param(
 )
 
 try {
-  $scriptPath = Split-Path -parent $MyInvocation.InvocationName;
+  $scriptPath = Split-Path $script:MyInvocation.MyCommand.Path
   import-module (join-path $scriptPath psake.psm1)
   $psake.use_exit_on_error = $true
   invoke-psake $buildFile $taskList $framework $docs $parameters $properties
