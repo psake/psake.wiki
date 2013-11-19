@@ -1,0 +1,21 @@
+<p>
+You can set retry rules for a task function by using the <b>maxRetries</b> parameter.  For example, to have your task retry 3 times due to <b>any</b> unhandled exception:
+</p>
+
+<pre>
+task MyTask -maxRetries 3
+</pre>
+
+<p>
+You can also optionally specify a task to be retried only when a certain error message occurs using the <b>retryTriggerErrorPattern</b> parameter in conjunction with <b>maxRetries</b>:
+</p>
+
+<pre>
+task MyTask -maxRetries 3 -retryTriggerErrorPattern "Service is not currently available."
+</pre>
+
+<p>
+<b>Notes</b>
+# psake will wait 1 second between retries.
+# The default for the maxRetries parameter if not specified is 0, i.e. the task will not be retried.
+</p>
