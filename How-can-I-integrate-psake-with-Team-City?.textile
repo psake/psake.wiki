@@ -12,8 +12,10 @@ Add a new build step and select *PowerShell* runner.
 # Set your working directory (typically the directory where your build scripts are located)
 # Select *Source code* mode in Script input
 # Insert into Script Source
+```
 Import-Module 'PATH_TO_PSAKE_ROOT_FOLDER\psake.psm1'
 Invoke-psake .\PSAKE_BUILD_FILENAME.ps1 RunTests 
+```
 # For 4.0.0: Make sure you have added **<code>$psake.use_exit_on_error = $true</code>** somewhere before the Invoke-psake call (e.g., amend the <code>psake.ps1</code> file)
 # For 4.0.1 unofficial realease on NuGet no additional steps are required
 # For current development version append to <code>& .\psake.ps1</code> also <code>; if ($psake.build_success -eq $false) { exit 1 } else { exit 0 }"</code> to notify TeamCity about build failure
