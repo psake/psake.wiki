@@ -22,4 +22,7 @@ task TestParams {
 Notice how you can refer to the parameters that were passed into the script from within the "properties" function.  The value of the $p1 variable should be the string "v1" and the value of the $p2 variable should be "v2".
 </p>
 
+<p>
+A "properties" function in the build script can override a parameter passed to the Invoke-psake function. In the example above, if the parameters hashtable was <code>@{"p1"="v1";"p2"="v2";"my_property"="hello"}</code>, then <code>$my_property</code> would still end up set to "v1v2".
+</p>
 Next - [[How can I override a property defined in my psake script?]]
