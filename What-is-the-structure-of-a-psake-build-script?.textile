@@ -14,6 +14,8 @@ The functions are the following:
 
 An example psake script:
 <hr/>
+
+```
 Task default -Depends Test
 
 Task Test -Depends Compile, Clean {
@@ -27,6 +29,7 @@ Task Compile -Depends Clean {
 Task Clean {
    "Clean"
  }
+```
 <hr/>
 <p>The following is a BNF for a psake build script:</p>
 
