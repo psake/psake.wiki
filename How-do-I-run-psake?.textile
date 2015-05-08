@@ -34,8 +34,7 @@ You may also consider making a helper script for your builds so that you can con
 The following is an example helper script that configures psake to use the .NET 4.0 framework.
 </p>
 <pre>
-$scriptPath = Split-Path $MyInvocation.InvocationName
-Import-Module (join-path $scriptPath psake.psm1) -force
+Import-Module (join-path $PSScriptRoot psake.psm1) -force
 Invoke-psake -framework '4.0'
 </pre>
 
