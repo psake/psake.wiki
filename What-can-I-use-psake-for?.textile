@@ -1,3 +1,5 @@
+h1. This wiki is now deprecated.  Please see the latest documentation "here":http://psake.readthedocs.org/en/latest
+
 You can use *psake* for many things, building software, deploying software, back-end processing, etc...
 psake is written in PowerShell, so you have access to the entire .NET framework.
 
