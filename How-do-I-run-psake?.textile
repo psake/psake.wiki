@@ -1,3 +1,5 @@
+h1. This wiki is now deprecated.  Please see the latest documentation "here":http://psake.readthedocs.org/en/latest
+
 <p>
 *psake* is a PowerShell module and is contained in a file named psake.psm1.
 
