@@ -1,3 +1,5 @@
+h1. This wiki is now deprecated.  Please see the latest documentation "here":http://psake.readthedocs.org/en/latest
+
 <p>You can override a property in your build script using the "properties" parameter of the Invoke-psake function.  The following is an example:</p>
 <pre>
 C:\PS>Invoke-psake .\properties.ps1 -properties @{"x"="1";"y"="2"}
