@@ -1,3 +1,5 @@
+h1. This wiki is now deprecated.  Please see the latest documentation "here":http://psake.readthedocs.org/en/latest
+
 <p>
 "Hudson":http://hudson-ci.org/ is a popular continuous integration server, it can be used to run pretty much any kind of build.  To have Hudson run your psake build script you just need to create a Hudson job that will launch PowerShell with a parameter that is a PowerShell helper script that will in turn load the psake.psm1 module and then call the Invoke-psake function.  You can use the psake.ps1 helper script but you will need to modify it so that the $psake.use_exit_on_error is set to $true.
 
