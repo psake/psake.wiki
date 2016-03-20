@@ -1,3 +1,5 @@
+h1. This wiki is now deprecated.  Please see the latest documentation "here":http://psake.readthedocs.org/en/latest
+
 <p>
 Yes, the Invoke-psake function can be called recursively from within a "task" function
 
