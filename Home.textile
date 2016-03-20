@@ -1,5 +1,5 @@
 h1. Welcome to the psake FAQ
-<img src="http://github.com/JamesKovacs/psake/raw/master/images/SakeBottle.jpg" width="122" height="200">
+
 # [[What is psake?]]
 # [[How does psake work?]]
 # [[Where can I get psake?]]
