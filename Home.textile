@@ -1,4 +1,4 @@
-h1 This wiki is now deprecated.  Please see the latest documentation "here":http://psake.readthedocs.org/en/latest
+h1. This wiki is now deprecated.  Please see the latest documentation "here":http://psake.readthedocs.org/en/latest
 
 h1. Welcome to the psake FAQ
 
