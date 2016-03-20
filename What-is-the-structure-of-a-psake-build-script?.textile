@@ -1,3 +1,5 @@
+h1. This wiki is now deprecated.  Please see the latest documentation "here":http://psake.readthedocs.org/en/latest
+
 A psake build script contains calls to functions that the psake build engine will execute.
 
 The functions are the following:
