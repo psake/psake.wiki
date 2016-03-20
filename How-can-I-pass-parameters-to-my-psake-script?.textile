@@ -1,3 +1,5 @@
+h1. This wiki is now deprecated.  Please see the latest documentation "here":http://psake.readthedocs.org/en/latest
+
 <p>You can pass parameters to your build script using the "parameters" parameter of the Invoke-psake function.  The following is an example:</p>
 <pre>
  C:\PS>Invoke-psake .\parameters.ps1 -parameters @{"p1"="v1";"p2"="v2"}
