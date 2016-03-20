@@ -1,3 +1,5 @@
+h1. This wiki is now deprecated.  Please see the latest documentation "here":http://psake.readthedocs.org/en/latest
+
 <p>
 You can conditionally run a task by using the "precondition" parameter of the "task" function.  The "precondition" parameter expects a scriptblock as its value and that scriptblock should return a $true or $false.
 
