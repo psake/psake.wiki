@@ -1,3 +1,5 @@
+h1. This wiki is now deprecated.  Please see the latest documentation "here":http://psake.readthedocs.org/en/latest
+
 You can read this faq for help on how to use psake.
 
 You can also use the powershell command-let get-help on the *Invoke-psake* function to get more detailed help.
