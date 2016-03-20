@@ -1,3 +1,5 @@
+h1. This wiki is now deprecated.  Please see the latest documentation "here":http://psake.readthedocs.org/en/latest
+
 Here's an example of a basic script you can write to build a Visual Studio.Net solution:
 
 <pre>
