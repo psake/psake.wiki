@@ -1,3 +1,5 @@
+h1. This wiki is now deprecated.  Please see the latest documentation "here":http://psake.readthedocs.org/en/latest
+
 The source code has moved to GitHub: 
  * https://github.com/psake/psake.git
  * git://github.com/psake/psake.git
